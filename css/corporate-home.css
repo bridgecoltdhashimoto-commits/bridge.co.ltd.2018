@@ -358,3 +358,10 @@
     font-weight:800;
   }
 }
+
+/* Corporate entry point: the company and all business lines share the lead. */
+.corporate-home .hero-home{background-image:radial-gradient(ellipse at 85% 20%,#264a60 0,transparent 55%),linear-gradient(120deg,#091a2b,#142f43);background-color:#10283b}
+.corporate-home .hero-home::before{background:repeating-linear-gradient(115deg,transparent 0,transparent 95px,rgba(220,194,145,.055) 96px,rgba(220,194,145,.055) 97px,transparent 98px)}
+.corporate-home .hero h1{font-size:clamp(2.6rem,4.9vw,4.5rem);letter-spacing:-.055em;white-space:normal;line-height:1.35}
+.corporate-home .hero-button-primary strong::after{content:none}
+@media(max-width:640px){.corporate-home .hero h1{font-size:clamp(1.85rem,7.8vw,3.1rem);word-break:normal;letter-spacing:-.06em}.corporate-home .hero-home::before{background:repeating-linear-gradient(115deg,transparent 0,transparent 75px,rgba(220,194,145,.05) 76px,transparent 78px)}.corporate-home .hero-lead{font-size:.95rem;max-width:none}}
